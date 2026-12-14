@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>电商工作群</title><link rel="stylesheet" href="style.css"><script src="art.js" defer></script><script src="ops.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<aside>
+  <div class="grip"></div>
+  <div class="brand"><span id="logo"></span>电商工作群</div>
+  <button class="new" data-action="new"><i data-i="plus"></i>新建群聊<kbd>⌘ N</kbd></button>
+  <nav>
+    <button data-action="ops"><i data-i="star"></i>自动经营<span id="opCount"></span></button>
+    <button data-action="team"><i data-i="team"></i>成员与提示词<span id="count"></span></button>
+    <button data-action="profile"><i data-i="store"></i>店铺档案<span id="profileDot"></span></button>
+    <button data-action="folder"><i data-i="folder"></i>交付成果</button>
+  </nav>
+  <div class="label">最近群聊</div><div id="rooms"></div>
+  <footer><button data-action="check" title="重新检测 Codex 登录"><span id="led"></span><span id="login">正在连接…</span></button><button class="square" data-action="help" title="使用说明"><i data-i="help"></i></button></footer>
+</aside>
+<main>
+  <header><button id="roomTitle" data-action="rename" title="修改群聊名">新群聊</button><div class="grip"></div><button class="members" data-action="team" id="members"></button></header>
+  <div id="feed" role="log"><div id="messages"></div></div>
+  <div id="bottom">
+    <div class="composer">
+      <div id="picker" hidden></div><div id="attachments"></div>
+      <textarea id="box" rows="2" maxlength="16000" placeholder="把任务发到群里，或输入 @ 指定成员…" aria-label="发送任务"></textarea>
+      <div class="bar">
+        <button class="square" title="添加商品图、文档或数据" data-action="pick"><i data-i="clip"></i></button>
+        <button class="square" title="点名成员" data-action="mention"><i data-i="at"></i></button>
+        <b></b><button id="search" data-action="search" title="允许执行成员检索公开网页"><i data-i="globe"></i>联网调研</button>
+        <button id="picture" data-action="picture" title="要求一位成员使用 Codex 图片工具生成一张图"><i data-i="image"></i>生成图片</button>
+        <span class="flex"></span><span id="mode">自动分工</span><button id="send" data-action="send" title="发送（回车）" disabled><i data-i="up"></i></button>
+      </div>
+    </div>
+    <div class="caption">Enter 发送　·　Shift + Enter 换行　·　每位成员的工作会使用 Codex 额度</div>
+  </div>
+</main>
+<div id="overlay" hidden><section id="panel" role="dialog" aria-modal="true"></section></div>
+<div id="toast" hidden></div>
+</body></html>

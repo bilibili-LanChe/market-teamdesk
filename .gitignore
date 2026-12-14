@@ -1,0 +1,25 @@
+.DS_Store
+.build/
+*.log
+*.app/
+*.dmg
+*.zip
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+.codex/
+.idea/
+.vscode/
+
+# 运行数据、测试商品和交付文件只留在本机
+outputs/
+附件/
+交付成果/
+巡店数据/
+首款筹备.json*
+工作群.json*
+经营日报.csv
+*.xlsx

@@ -1,0 +1,9 @@
+{
+  "type":"object","additionalProperties":false,"required":["brief","tasks"],
+  "properties":{
+    "brief":{"type":"string"},
+    "tasks":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["role","mission","expertise","after"],"properties":{
+      "role":{"type":"string"},"mission":{"type":"string"},"expertise":{"type":"string"},"after":{"type":"array","items":{"type":"string"}}
+    }}}
+  }
+}
